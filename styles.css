@@ -47,18 +47,11 @@ a:hover { text-decoration: underline; }
   align-items: center;
   justify-content: space-between;
 }
-.brand { display: flex; align-items: baseline; gap: 8px; color: var(--text); }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); }
 .brand:hover { text-decoration: none; }
-.brand-mark {
-  font-weight: 800;
-  letter-spacing: 1px;
-  background: linear-gradient(135deg, var(--brand), var(--brand-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
-  font-size: 1.25rem;
-}
-.brand-text { color: var(--muted); font-weight: 600; }
+.brand-logo { border-radius: 8px; display: block; }
+.brand-text { color: var(--muted); font-weight: 600; font-size: 1.1rem; }
+.brand-text strong { color: var(--text); font-weight: 800; letter-spacing: 0.5px; }
 .nav-links { display: flex; gap: 28px; }
 .nav-links a { color: var(--muted); font-weight: 500; }
 .nav-links a:hover { color: var(--text); text-decoration: none; }
