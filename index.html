@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LCAY Innovations — Building communication tools for India and beyond</title>
+  <meta name="description" content="LCAY Innovations builds practical, privacy-respecting communication and field-coordination software. Maker of BharatTalk, the instant push-to-talk app for teams." />
+  <meta name="author" content="Abhishek Yadav" />
+  <meta property="og:title" content="LCAY Innovations" />
+  <meta property="og:description" content="Practical, privacy-respecting communication software. Maker of BharatTalk." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/bharattalk-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#top">
+        <span class="brand-mark">LCAY</span>
+        <span class="brand-text">Innovations</span>
+      </a>
+      <div class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#about">Leadership</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-inner">
+        <p class="eyebrow">LCAY Innovations</p>
+        <h1>Communication that works<br />when it matters most.</h1>
+        <p class="lede">
+          We build practical, privacy-respecting software that keeps teams
+          connected &mdash; on any network, and even when there is none.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#products">Explore our products</a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="section">
+      <div class="section-head">
+        <h2>Product Catalogue</h2>
+        <p>Tools designed for real teams &mdash; field crews, security details, fleets, and families.</p>
+      </div>
+
+      <div class="product-grid">
+        <!-- BharatTalk: flagship -->
+        <article class="product-card featured">
+          <div class="product-media">
+            <img src="assets/bharattalk-icon.png" alt="BharatTalk app icon" width="96" height="96" />
+          </div>
+          <div class="product-body">
+            <div class="product-titleline">
+              <h3>BharatTalk</h3>
+              <span class="badge">Flagship</span>
+            </div>
+            <p class="product-tagline">Push-to-Talk Radio for your team.</p>
+            <p class="product-desc">
+              BharatTalk turns any Android phone into an instant team radio. Press
+              to talk, release to listen &mdash; your voice reaches the whole
+              channel in real time, with no numbers to dial and no calls to set up.
+            </p>
+            <ul class="feature-list">
+              <li>Instant, low-latency push-to-talk over Wi-Fi or mobile data</li>
+              <li>Live team map &mdash; see teammates while location sharing is on</li>
+              <li>Works offline &mdash; relays voice phone-to-phone over Bluetooth LE &amp; Wi-Fi Aware</li>
+              <li>Organisations, channels, roles &amp; join codes for real teams</li>
+              <li>Sign in by email or phone &mdash; one unified account</li>
+              <li>Privacy-respecting: voice is not recorded; location is foreground-only; encrypted in transit</li>
+            </ul>
+            <div class="product-tags">
+              <span>Push-to-talk</span><span>Walkie-talkie</span><span>Team comms</span><span>Offline mesh</span>
+            </div>
+            <p class="product-meta">Android &middot; Communication &middot; Available on Google Play (in testing)</p>
+          </div>
+        </article>
+
+        <!-- Coming soon / extensible slot -->
+        <article class="product-card upcoming">
+          <div class="product-body">
+            <div class="product-titleline">
+              <h3>More to come</h3>
+              <span class="badge badge-muted">In development</span>
+            </div>
+            <p class="product-desc">
+              We are actively expanding the LCAY Innovations catalogue with new
+              communication and field-coordination tools. Details will be published
+              here as products reach release.
+            </p>
+            <p class="product-meta">Want early access or a partnership? <a href="#contact">Reach out.</a></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ABOUT / LEADERSHIP -->
+    <section id="about" class="section section-alt">
+      <div class="section-head">
+        <h2>Leadership</h2>
+        <p>Founder-led, product-first.</p>
+      </div>
+      <div class="leader">
+        <div class="leader-avatar" aria-hidden="true">AY</div>
+        <div class="leader-body">
+          <h3>Abhishek Yadav</h3>
+          <p class="leader-role">CEO &amp; Founder, LCAY Innovations</p>
+          <p>
+            Abhishek founded LCAY Innovations to build communication software that
+            is fast, dependable, and respectful of its users. He leads product and
+            engineering &mdash; setting the bar that every LCAY product should work
+            on the networks people actually have, protect their privacy by default,
+            and feel effortless in the field.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="section-head">
+        <h2>Contact</h2>
+        <p>For products, partnerships, or support.</p>
+      </div>
+      <div class="contact-card">
+        <p class="contact-line"><span class="contact-label">Company</span> LCAY Innovations</p>
+        <p class="contact-line"><span class="contact-label">Email</span> <a href="mailto:abhishek.yadav@hotmail.com">abhishek.yadav@hotmail.com</a></p>
+        <p class="contact-line"><span class="contact-label">Founder</span> Abhishek Yadav, CEO &amp; Founder</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year">2026</span> LCAY Innovations. All rights reserved.</p>
+    <p class="footer-sub">BharatTalk is a product of LCAY Innovations.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
